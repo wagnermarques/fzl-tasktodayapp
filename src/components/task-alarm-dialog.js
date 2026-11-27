@@ -99,6 +99,25 @@ export class TaskAlarmDialog extends LitElement {
       margin: 6px 0;
       padding-left: 20px;
     }
+    .task-desc table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0;
+      font-size: 0.85rem;
+      border: 1px solid var(--md-sys-color-outline-variant, #cac4d0);
+    }
+    .task-desc th {
+      background: var(--md-sys-color-surface-container-high, #ece6f0);
+      color: var(--md-sys-color-on-surface, #1d1b20);
+      font-weight: 600;
+      text-align: left;
+      padding: 4px 8px;
+      border: 1px solid var(--md-sys-color-outline-variant, #cac4d0);
+    }
+    .task-desc td {
+      padding: 4px 8px;
+      border: 1px solid var(--md-sys-color-outline-variant, #cac4d0);
+    }
     .task-desc a {
       color: var(--md-sys-color-primary, #6750a4);
       word-break: break-all;

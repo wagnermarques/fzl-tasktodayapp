@@ -174,6 +174,34 @@ export class TaskCard extends LitElement {
     .description a {
       color: var(--md-sys-color-primary, #6750a4);
     }
+    .description table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 6px 0;
+      font-size: 0.8rem;
+      border: 1px solid var(--md-sys-color-outline-variant, #cac4d0);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .description th {
+      background: var(--md-sys-color-surface-container-high, #ece6f0);
+      color: var(--md-sys-color-on-surface, #1d1b20);
+      font-weight: 600;
+      text-align: left;
+      padding: 4px 8px;
+      border: 1px solid var(--md-sys-color-outline-variant, #cac4d0);
+    }
+    .description td {
+      padding: 4px 8px;
+      border: 1px solid var(--md-sys-color-outline-variant, #cac4d0);
+      color: var(--md-sys-color-on-surface, #1d1b20);
+    }
+    .description tr:nth-child(even) td {
+      background: var(--md-sys-color-surface-container-lowest, #ffffff);
+    }
+    .description tr:nth-child(odd) td {
+      background: var(--md-sys-color-surface-container-low, #f7f2fa);
+    }
     .meta-row {
       display: flex;
       align-items: center;

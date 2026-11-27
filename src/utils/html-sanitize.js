@@ -1,7 +1,10 @@
 import DOMPurify from 'dompurify'
 
-const ALLOWED_TAGS = ['b', 'strong', 'i', 'em', 'u', 'ul', 'ol', 'li', 'a', 'br', 'p', 'div', 'span']
-const ALLOWED_ATTR = ['href']
+const ALLOWED_TAGS = [
+  'b', 'strong', 'i', 'em', 'u', 'ul', 'ol', 'li', 'a', 'br', 'p', 'div', 'span',
+  'table', 'thead', 'tbody', 'tfoot', 'tr', 'th', 'td'
+]
+const ALLOWED_ATTR = ['href', 'target', 'rel', 'colspan', 'rowspan', 'class']
 
 DOMPurify.addHook('afterSanitizeAttributes', node => {
   if (node.tagName === 'A') {
